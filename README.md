@@ -2,7 +2,7 @@
 
 <table>
 <tr>
-<td width="28%" align="center"><img src="assets/terminal/avatar.svg" width="180" alt="Custom pixel-art developer with purple hoodie and laptop"/><br/><code>PLAYER: ANANT</code></td>
+<td width="28%" align="center"><img src="assets/terminal/workstation.webp" width="192" alt="Pixel-art developer at a neon workstation with headphones and music player"/><br/><code>PLAYER: ANANT</code></td>
 <td>
 
 **`$ whoami`**
