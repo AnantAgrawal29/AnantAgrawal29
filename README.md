@@ -1,73 +1,79 @@
-<p align="center">
-  <img src="profile.png" alt="Anant Agrawal" width="160" />
-</p>
+<p align="center"><img src="assets/terminal/header.svg" width="100%" alt="Anant Agrawal — Full-stack engineer / Applied AI developer"/></p>
 
-<h1 align="center">Anant Agrawal</h1>
-<p align="center"><strong>Software Engineering · Full-Stack Development · Applied AI</strong></p>
-<p align="center">Co-founder &amp; Lead Developer at Voikes Technologies | CSE Undergraduate, PSIT Kanpur</p>
+<table>
+<tr>
+<td width="28%" align="center"><img src="assets/terminal/avatar.svg" width="180" alt="Custom pixel-art developer with purple hoodie and laptop"/><br/><code>PLAYER: ANANT</code></td>
+<td>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/anant-agrawal-81a0aa21a/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/AnantAgrawal29?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+**`$ whoami`**
 
-## About me
+Co-founder & Lead Developer at Voikes Technologies  
+Computer Science undergraduate · PSIT Kanpur
 
-I'm a computer science undergraduate and developer interested in building software that connects AI capabilities with practical applications. My work spans full-stack applications, backend services, conversational AI and embedded-system integration.
+Building full-stack applications, intelligent conversational systems and assistive technology.
 
-- Building AI-enabled applications and assistive technology at Voikes Technologies.
-- Working with local LLMs, retrieval-augmented generation (RAG), and conversational systems.
-- Strengthening my foundations in data structures, algorithms, system design, databases and computer networks.
-- Interested in open-source collaboration, software engineering internships and reliable backend architecture.
+`CLASS: SOFTWARE ENGINEER`  
+`SPECIALIZATION: APPLIED AI`
 
-## Technical toolkit
+<a href="https://www.linkedin.com/in/anant-agrawal-81a0aa21a/"><img src="https://img.shields.io/badge/LinkedIn-7551B8?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/AnantAgrawal29?tab=repositories"><img src="https://img.shields.io/badge/Repositories-30234B?style=flat-square&logo=github&logoColor=white" alt="Repositories"/></a>
 
-<p align="center">
-  <img alt="Java, C++, Python, JavaScript, React, Next.js, Node.js, Express, Flask, FastAPI, MongoDB, SQLite, Redis, Docker, Linux and Git" src="https://skillicons.dev/icons?i=java,cpp,py,js,react,nextjs,nodejs,express,flask,fastapi,mongodb,sqlite,redis,docker,linux,git&perline=8" />
-</p>
+</td>
+</tr>
+</table>
 
-| Area | Technologies |
+## `01 / skill-tree`
+
+<p align="center"><img src="assets/terminal/skill.svg" width="100%" alt="Skill tree: Java, C++, Python, JavaScript; React, Next.js, Node.js; Ollama, LangChain, RAG; Linux, Docker, Git; MongoDB, SQLite, Redis; DSA, operating systems, networks"/></p>
+
+<details>
+<summary><b>Expand technical inventory</b></summary>
+
+| Domain | Toolkit |
 | --- | --- |
 | Languages | Java, C++, Python, JavaScript |
 | Frontend | React, Next.js, HTML, CSS |
 | Backend | Node.js, Express, Flask, FastAPI, REST APIs |
 | Data | MongoDB, SQLite, Redis |
-| AI engineering | Ollama, LangChain, LLM APIs, RAG |
-| Development tools | Git, GitHub, Docker, Linux, WSL, Postman |
+| AI | Ollama, LangChain, LLM APIs, RAG |
+| Tools | Git, GitHub, Docker, Linux, WSL, Postman |
 
-## Projects & experiments
+</details>
 
-| Project | Focus |
+## `02 / quest-log`
+
+| Quest | Objective | Status |
+| --- | --- | --- |
+| [VOKA](https://github.com/AnantAgrawal29/voka) | Conversational AI for mental well-being and assistive technology | ![Prototype](https://img.shields.io/badge/PROTOTYPE-7551B8?style=flat-square) |
+| [VOKA Chat](https://github.com/AnantAgrawal29/voka-chat) | Conversational application experiments | ![Development](https://img.shields.io/badge/DEVELOPMENT-493176?style=flat-square) |
+| [LangChain Demo](https://github.com/AnantAgrawal29/langchain-demo) | Document retrieval and arXiv research workflows | ![Lab](https://img.shields.io/badge/LAB-30234B?style=flat-square) |
+| [RAG Demo](https://github.com/AnantAgrawal29/rag-demo) | Retrieval-augmented generation experiments | ![Lab](https://img.shields.io/badge/LAB-30234B?style=flat-square) |
+| [Backend](https://github.com/AnantAgrawal29/Backend) | Backend development and API practice | ![Practice](https://img.shields.io/badge/PRACTICE-30234B?style=flat-square) |
+
+> **Next objectives:** agent-based workflows · system design · DSA · cloud infrastructure · open-source collaboration
+
+## `03 / achievements-unlocked`
+
+| Achievement | Milestone |
 | --- | --- |
-| [VOKA](https://github.com/AnantAgrawal29/voka) | AI-powered conversational companion for mental well-being and assistive applications. |
-| [VOKA Chat](https://github.com/AnantAgrawal29/voka-chat) | Conversational AI application work. |
-| [LangChain Demo](https://github.com/AnantAgrawal29/langchain-demo) | Python-based experiments with document retrieval, including an arXiv retriever. |
-| [RAG Demo](https://github.com/AnantAgrawal29/rag-demo) | Exploration of retrieval-augmented generation workflows. |
-| [Backend](https://github.com/AnantAgrawal29/Backend) | Backend development practice. |
+| ![Founder](https://img.shields.io/badge/01-FOUNDER-7551B8?style=for-the-badge) | Co-founder & Lead Developer — Voikes Technologies |
+| ![Leadership](https://img.shields.io/badge/02-LEADERSHIP-7551B8?style=for-the-badge) | IEEE Robotics and Automation Society, PSIT |
+| ![Finalist](https://img.shields.io/badge/03-FINALIST-7551B8?style=for-the-badge) | InnerveX 2026 — Hardware Track finalist |
+| ![Showcase](https://img.shields.io/badge/04-SHOWCASE-7551B8?style=for-the-badge) | TechExpo PSIT 2025 — Assistive technology prototype |
 
-These repositories include prototypes, experiments and ongoing work.
-
-## Leadership & milestones
-
-- Co-founder and Lead Developer — Voikes Technologies
-- Leadership — IEEE Robotics and Automation Society, PSIT
-- InnerveX 2026 — Hardware Track finalist
-- TechExpo PSIT 2025 — Assistive technology prototype showcase
-
-## Current focus
-
-- AI engineering: LLM integration, RAG and agent-based workflows.
-- Backend engineering: API design, database architecture and system design.
-- Software engineering fundamentals: DSA, operating systems and networking.
-- Deployment: containerization, Linux and cloud infrastructure.
-
-## GitHub activity
+## `04 / activity-dashboard`
 
 <p align="center">
-  <img alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AnantAgrawal29&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AnantAgrawal29&amp;show_icons=true&amp;bg_color=100d1b&amp;title_color=c4b5fd&amp;text_color=e9d5ff&amp;icon_color=67e8f9&amp;border_color=493176"/>
+<img width="49%" alt="Top repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnantAgrawal29&amp;layout=compact&amp;bg_color=100d1b&amp;title_color=c4b5fd&amp;text_color=e9d5ff&amp;border_color=493176"/>
 </p>
 
-<p align="center">
-  <a href="https://github.com/AnantAgrawal29?tab=repositories">Explore my repositories</a> ·
-  <a href="https://www.linkedin.com/in/anant-agrawal-81a0aa21a/">Connect on LinkedIn</a>
-</p>
+### `$ run contribution-snake`
+
+<p align="center"><img src="assets/terminal/snake.svg" width="100%" alt="Purple contribution snake — generated by the profile workflow"/></p>
+
+<sub>Contribution animation refreshes daily through <a href="https://github.com/AnantAgrawal29/AnantAgrawal29/actions/workflows/profile-snake.yml">GitHub Actions</a> once the first run succeeds.</sub>
+
+---
+
+<p align="center"><img src="assets/terminal/footer.svg" width="100%" alt="Keep building — session active"/></p>
