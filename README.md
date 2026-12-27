@@ -45,6 +45,7 @@ Building full-stack applications, intelligent conversational systems and assisti
 | Quest | Objective | Status |
 | --- | --- | --- |
 | [VOKA](https://github.com/AnantAgrawal29/voka) | Conversational AI for mental well-being and assistive technology | ![Prototype](https://img.shields.io/badge/PROTOTYPE-7551B8?style=flat-square) |
+| [Motivo](https://github.com/AnantAgrawal29/motivo) | MERN automotive platform for vehicle discovery, shortlisting and city-specific price comparison; AI recommendations planned | ![Development](https://img.shields.io/badge/DEVELOPMENT-493176?style=flat-square) |
 | [VOKA Chat](https://github.com/AnantAgrawal29/voka-chat) | Conversational application experiments | ![Development](https://img.shields.io/badge/DEVELOPMENT-493176?style=flat-square) |
 | [LangChain Demo](https://github.com/AnantAgrawal29/langchain-demo) | Document retrieval and arXiv research workflows | ![Lab](https://img.shields.io/badge/LAB-30234B?style=flat-square) |
 | [RAG Demo](https://github.com/AnantAgrawal29/rag-demo) | Retrieval-augmented generation experiments | ![Lab](https://img.shields.io/badge/LAB-30234B?style=flat-square) |
@@ -52,7 +53,15 @@ Building full-stack applications, intelligent conversational systems and assisti
 
 > **Next objectives:** agent-based workflows · system design · DSA · cloud infrastructure · open-source collaboration
 
-## `03 / achievements-unlocked`
+## `03 / learning-lab`
+
+| Repository | Focus | Track |
+| --- | --- | --- |
+| [Learning-React](https://github.com/AnantAgrawal29/Learning-React) | React and frontend development | ![React](https://img.shields.io/badge/REACT-493176?style=flat-square&logo=react&logoColor=67e8f9) |
+| [Learning-JavaScript](https://github.com/AnantAgrawal29/Learning-JavaScript) | JavaScript fundamentals and hands-on practice | ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-493176?style=flat-square&logo=javascript&logoColor=f7df1e) |
+| [Learning-Python](https://github.com/AnantAgrawal29/Learning-Python) | Python programming and exercises | ![Python](https://img.shields.io/badge/PYTHON-493176?style=flat-square&logo=python&logoColor=93c5fd) |
+
+## `04 / achievements-unlocked`
 
 | Achievement | Milestone |
 | --- | --- |
@@ -61,7 +70,7 @@ Building full-stack applications, intelligent conversational systems and assisti
 | ![Finalist](https://img.shields.io/badge/03-FINALIST-7551B8?style=for-the-badge) | InnerveX 2026 — Hardware Track finalist |
 | ![Showcase](https://img.shields.io/badge/04-SHOWCASE-7551B8?style=for-the-badge) | TechExpo PSIT 2025 — Assistive technology prototype |
 
-## `04 / activity-dashboard`
+## `05 / activity-dashboard`
 
 <p align="center">
 <img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=AnantAgrawal29&amp;show_icons=true&amp;bg_color=100d1b&amp;title_color=c4b5fd&amp;text_color=e9d5ff&amp;icon_color=67e8f9&amp;border_color=493176"/>
